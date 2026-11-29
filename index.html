@@ -7,7 +7,7 @@
 </head>
 <body>
 <title>スペイン語B1 学習ノート</title>
-<meta name="b1-build" content="1795965152183">
+<meta name="b1-build" content="1795968297046">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
@@ -25,6 +25,7 @@
   --es-mark: #d5f6ec;
   --warn: #c37d0d;
   --warn-bg: #fdf4e1;
+  --hl: #ffe680;
   --shadow: rgba(10, 10, 10, 0.12);
   --font: "Inter", "Noto Sans JP", "Yu Gothic UI", "Hiragino Sans", "Meiryo", sans-serif;
   --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
@@ -34,14 +35,14 @@
   :root:not([data-theme="light"]) {
     --canvas: #0d0e0e; --surface: #1a1b1c; --hairline: #2b2c2e; --ink: #ffffff; --text: #dcdcde;
     --steel: #b0b0b3; --stone: #8a8a8d; --green: #00d4a4; --es: #7cebcb; --es-mark: #12453a;
-    --warn: #e5a53a; --warn-bg: #33270f; --shadow: rgba(0, 0, 0, 0.5);
+    --warn: #e5a53a; --warn-bg: #33270f; --hl: #6b5a12; --shadow: rgba(0, 0, 0, 0.5);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --canvas: #0d0e0e; --surface: #1a1b1c; --hairline: #2b2c2e; --ink: #ffffff; --text: #dcdcde;
   --steel: #b0b0b3; --stone: #8a8a8d; --green: #00d4a4; --es: #7cebcb; --es-mark: #12453a;
-  --warn: #e5a53a; --warn-bg: #33270f; --shadow: rgba(0, 0, 0, 0.5);
+  --warn: #e5a53a; --warn-bg: #33270f; --hl: #6b5a12; --shadow: rgba(0, 0, 0, 0.5);
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -204,6 +205,8 @@ p:has(img) em { display: block; font-size: 13px; color: var(--steel); font-weigh
 .card-title { font-weight: 600; color: var(--ink); line-height: 1.5; }
 .card-snip { font-size: 14px; color: var(--steel); line-height: 1.6; }
 mark { background: var(--es-mark); color: var(--ink); border-radius: 4px; padding: 0 1px; }
+/* 自分で大事だと思った所のマーカー：ノートに <mark class="hl">〜</mark> と書く */
+mark.hl { background: linear-gradient(transparent 35%, var(--hl) 35%); color: inherit; border-radius: 2px; padding: 0 2px; }
 .chip { font-size: 12px; line-height: 1.7; padding: 0 8px; border-radius: 9999px; border: 1px solid var(--hairline); color: var(--steel); font-weight: 600; }
 .chip.new { background: var(--ink); border-color: var(--ink); color: var(--canvas); }
 .chip.key { border-color: var(--warn); color: var(--warn); }
